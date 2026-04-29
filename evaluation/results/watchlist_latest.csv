@@ -1,0 +1,6 @@
+Stock,Prediction,Expected_Movement,Confidence,Confidence_Level,Recommendation,Last_Date,Last_Close,XAI_Factors
+HINDUNILVR,FLAT,~0%,45.6%,Weak Signal,OBSERVE,2025-12-22,Rs.2289.50,volatility_ratio: 0.016 — key driver | hist_vol_20d: 0.014 — key driver | nifty_ret_5d: -0.003 — key driver | P/E 52.2 — expensive | Profit growth 1.6% — moderate
+AXISBANK,FLAT,~0%,42.5%,Weak Signal,OBSERVE,2025-12-22,Rs.1233.20,volatility_ratio: 0.016 — key driver | hist_vol_20d: 0.014 — key driver | nifty_ret_5d: -0.003 — key driver | P/E 12.5 — fair value | Profit growth 143.9% — strong
+SUNPHARMA,FLAT,~0%,41.4%,Weak Signal,OBSERVE,2025-12-22,Rs.1758.38,volatility_ratio: 0.016 — key driver | hist_vol_20d: 0.011 — key driver | nifty_ret_5d: -0.003 — key driver | P/E 46.5 — expensive | Profit growth 13.0% — strong
+BPCL,FLAT,~0%,36.3%,Weak Signal,OBSERVE,2025-12-22,Rs.359.75,volatility_ratio: 0.021 — key driver | hist_vol_20d: 0.015 — key driver | nifty_ret_5d: -0.003 — key driver | P/E 4.3 — fair value | Profit growth 1160.4% — strong
+M&M,FLAT,~0%,41.3%,Weak Signal,OBSERVE,2025-12-22,Rs.3616.70,volatility_ratio: 0.017 — key driver | hist_vol_20d: 0.010 — key driver | nifty_ret_5d: -0.003 — key driver | P/E 31.8 — fair value | Profit growth 9.6% — moderate
